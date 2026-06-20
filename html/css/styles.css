@@ -1,0 +1,343 @@
+/* =========================================================
+   Ristorante — global styles
+   Inspired by hussargrill.co.za
+   Palette: charcoal #1a1a1a, cream #f4ede0, gold #c9a86a,
+            forest #2d4536, deep red #6b1f1f
+   ========================================================= */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  color: #1a1a1a;
+  background: #f4ede0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #1a1a1a;
+  color: #f4ede0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand { display: flex; flex-direction: column; line-height: 1; }
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  letter-spacing: 0.25em;
+  color: #c9a86a;
+}
+.brand-tag {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 11px;
+  color: #c9a86a;
+  margin-top: 4px;
+  letter-spacing: 0.1em;
+}
+
+.nav-links { display: flex; gap: 36px; }
+.nav-links a {
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #f4ede0;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: #c9a86a; }
+
+.btn-reserve {
+  border: 1px solid #c9a86a;
+  color: #c9a86a;
+  padding: 12px 24px;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+.btn-reserve:hover { background: #c9a86a; color: #1a1a1a; }
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  height: 90vh;
+  min-height: 600px;
+  background: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=1920&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f4ede0;
+  text-align: center;
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+.hero-content { position: relative; z-index: 1; max-width: 800px; padding: 0 20px; }
+
+.hero-badge {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: #c9a86a;
+  margin-bottom: 24px;
+  letter-spacing: 0.1em;
+}
+.hero h1 {
+  font-size: clamp(40px, 6vw, 72px);
+  margin-bottom: 24px;
+}
+.hero h1 em {
+  font-style: italic;
+  color: #c9a86a;
+  font-weight: 400;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 36px;
+  opacity: 0.9;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #c9a86a;
+  color: #1a1a1a;
+  padding: 16px 40px;
+  font-size: 13px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+.btn-primary:hover { background: #b89456; }
+
+/* ---------- STORY SECTION ---------- */
+.story {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 100px 24px;
+  text-align: center;
+}
+.story-text {
+  font-size: 18px;
+  margin-bottom: 32px;
+  color: #3a3a3a;
+}
+.dropcap {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  float: left;
+  line-height: 1;
+  padding: 4px 8px 0 0;
+  color: #1a1a1a;
+}
+
+/* ---------- PAGE CONTAINER (used by other pages) ---------- */
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+.page h1 {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+.page-subtitle {
+  text-align: center;
+  color: #6a6a6a;
+  font-style: italic;
+  margin-bottom: 50px;
+}
+
+/* ---------- MENU GRID ---------- */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+.menu-card {
+  background: #fff;
+  border: 1px solid #e5dcc8;
+  padding: 28px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+.menu-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.menu-card .price {
+  color: #c9a86a;
+  font-weight: 600;
+  font-size: 18px;
+  margin: 12px 0;
+}
+.menu-card p { color: #5a5a5a; font-size: 14px; }
+
+/* ---------- FORMS ---------- */
+.form {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 40px;
+  border: 1px solid #e5dcc8;
+}
+.form label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #6a6a6a;
+  margin-bottom: 8px;
+  margin-top: 18px;
+}
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d4c9af;
+  background: #faf6ec;
+  font-family: inherit;
+  font-size: 15px;
+  color: #1a1a1a;
+}
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: #c9a86a;
+}
+.form button {
+  margin-top: 28px;
+  width: 100%;
+  background: #1a1a1a;
+  color: #c9a86a;
+  border: none;
+  padding: 16px;
+  font-size: 13px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.form button:hover { background: #2d2d2d; }
+
+/* ---------- MESSAGES ---------- */
+.msg-success { color: #2d4536; background: #e8f0e9; padding: 14px; margin-top: 16px; text-align: center; }
+.msg-error   { color: #6b1f1f; background: #f5e3e3; padding: 14px; margin-top: 16px; text-align: center; }
+
+/* ---------- REVIEWS ---------- */
+.review-card {
+  background: #fff;
+  border-left: 3px solid #c9a86a;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+.review-card .stars { color: #c9a86a; font-size: 18px; }
+.review-card .author { font-weight: 600; margin-top: 8px; }
+
+/* ---------- ORDER PAGE (2-column) ---------- */
+.order-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+.cart {
+  background: #1a1a1a;
+  color: #f4ede0;
+  padding: 28px;
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+.cart h2 { color: #c9a86a; margin-bottom: 18px; }
+.cart-item {
+  display: flex; justify-content: space-between;
+  padding: 10px 0; border-bottom: 1px solid #333;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #1a1a1a;
+  color: #c9a86a;
+  text-align: center;
+  padding: 30px;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+}
+
+/* ---------- HAMBURGER (mobile) ---------- */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;          /* HIDE MENU */
+    flex-direction: column;
+    width: 100%;
+    background: white;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    padding: 20px;
+    gap: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.active {
+    display: flex;          /* SHOW MENU WHEN CLICKED */
+  }
+
+  .order-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart {
+    position: static;
+  }
+}
+@media (max-width: 600px) {
+  .hero { height: 70vh; }
+  .page { padding: 40px 16px; }
+  .form { padding: 24px; }
+}

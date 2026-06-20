@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Online - Ristorante</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1 class="logo">🍴 Ristorante</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservations.html">Reservations</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="order.html">Order Online</a></li>
+      <li><a href="locations.html">Locations</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h2 class="page-title">Order Online</h2>
+    <div id="message"></div>
+
+    <div class="order-layout">
+      <!-- LEFT: Menu items to add -->
+      <div id="menu-list" class="menu-grid">
+        <p>Loading menu...</p>
+      </div>
+
+      <!-- RIGHT: Cart + customer info -->
+      <aside class="cart-box">
+        <h3>Your Cart</h3>
+        <div id="cart-items"><p>Cart is empty.</p></div>
+        <div class="cart-total" id="cart-total">Total: $0.00</div>
+
+        <form id="order-form" style="margin-top: 15px;">
+          <label>Your Name</label>
+          <input type="text" id="customerName" required />
+
+          <label>Phone Number</label>
+          <input type="tel" id="customerPhone" required />
+
+          <button type="submit" class="btn btn-full">Place Order</button>
+        </form>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/order.js"></script>
+  <script src="/js/menu-toggle.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews - Ristorante</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1 class="logo">🍴 Ristorante</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservations.html">Reservations</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="order.html">Order Online</a></li>
+      <li><a href="locations.html">Locations</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h2 class="page-title">Customer Reviews</h2>
+
+    <!-- Form to leave a review -->
+    <form id="review-form" class="form">
+      <label>Your Name</label>
+      <input type="text" id="customerName" required />
+
+      <label>Rating (1-5)</label>
+      <select id="rating" required>
+        <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+        <option value="4">⭐⭐⭐⭐ (4)</option>
+        <option value="3">⭐⭐⭐ (3)</option>
+        <option value="2">⭐⭐ (2)</option>
+        <option value="1">⭐ (1)</option>
+      </select>
+
+      <label>Your Comment</label>
+      <textarea id="comment" required></textarea>
+
+      <button type="submit" class="btn btn-full">Submit Review</button>
+    </form>
+
+    <div id="message"></div>
+
+    <h3 style="margin: 30px 0 15px;">What people are saying</h3>
+    <div id="review-list">
+      <p>Loading reviews...</p>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/reviews.js"></script>
+  <script src="/js/menu-toggle.js"></script>
+</body>
+</html>
