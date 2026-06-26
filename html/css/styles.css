@@ -54,7 +54,24 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: 0.1em;
 }
 
-.nav-links { display: flex; gap: 36px; }
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  letter-spacing: 0.15em;
+  color: #f4ede0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+.nav-links li {
+  list-style: none;
+}
 .nav-links a {
   font-size: 13px;
   letter-spacing: 0.2em;
@@ -142,11 +159,13 @@ a { color: inherit; text-decoration: none; }
 }
 .dropcap {
   font-family: 'Playfair Display', serif;
-  font-size: 48px;
-  float: left;
-  line-height: 1;
-  padding: 4px 8px 0 0;
+  font-size: 56px;
+  display: inline-block;
+  line-height: 1;            /* match baseline with first text line */
+  margin: 0 6px 0 0;        /* small gap so letter sits close to text */
   color: #1a1a1a;
+  vertical-align: baseline;
+  transform: translateY(2px); /* small vertical nudge */
 }
 
 /* ---------- PAGE CONTAINER (used by other pages) ---------- */
@@ -315,7 +334,7 @@ a { color: inherit; text-decoration: none; }
     display: none;          /* HIDE MENU */
     flex-direction: column;
     width: 100%;
-    background: white;
+    background: #1a1a1a;   /* match navbar — remove white */
     position: absolute;
     top: 70px;
     left: 0;

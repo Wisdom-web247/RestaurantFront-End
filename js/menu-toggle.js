@@ -1,6 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
-  console.log("menu-toggle.js loaded");
-
+function initMenuToggle() {
   const hamburger = document.getElementById("hamburger");
   const navLinks = document.querySelector(".nav-links");
 
@@ -15,7 +13,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   hamburger.addEventListener("click", () => {
-    console.log("hamburger clicked");
     navLinks.classList.toggle("active");
   });
-});
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initMenuToggle);
+} else {
+  initMenuToggle();
+}
